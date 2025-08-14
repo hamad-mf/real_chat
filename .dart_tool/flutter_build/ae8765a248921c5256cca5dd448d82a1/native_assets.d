@@ -1,0 +1,1 @@
+ D:\\flutter\ practice\\FLUTTER\\real_chat\\.dart_tool\\flutter_build\\ae8765a248921c5256cca5dd448d82a1\\native_assets.yaml: 

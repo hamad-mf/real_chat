@@ -1,0 +1,20 @@
+@echo off
+"D:\\softwares\\android_sdk\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HD:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\groovy" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=23" ^
+  "-DANDROID_PLATFORM=android-23" ^
+  "-DANDROID_ABI=x86_64" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=x86_64" ^
+  "-DANDROID_NDK=D:\\softwares\\android_sdk\\Sdk\\ndk\\26.3.11579264" ^
+  "-DCMAKE_ANDROID_NDK=D:\\softwares\\android_sdk\\Sdk\\ndk\\26.3.11579264" ^
+  "-DCMAKE_TOOLCHAIN_FILE=D:\\softwares\\android_sdk\\Sdk\\ndk\\26.3.11579264\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=D:\\softwares\\android_sdk\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=D:\\flutter practice\\FLUTTER\\real_chat\\build\\app\\intermediates\\cxx\\Debug\\475t1m40\\obj\\x86_64" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=D:\\flutter practice\\FLUTTER\\real_chat\\build\\app\\intermediates\\cxx\\Debug\\475t1m40\\obj\\x86_64" ^
+  "-DCMAKE_BUILD_TYPE=Debug" ^
+  "-BD:\\flutter practice\\FLUTTER\\real_chat\\android\\app\\.cxx\\Debug\\475t1m40\\x86_64" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli

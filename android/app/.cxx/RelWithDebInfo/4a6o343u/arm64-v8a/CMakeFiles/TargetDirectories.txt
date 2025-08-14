@@ -1,0 +1,2 @@
+D:/flutter practice/FLUTTER/real_chat/android/app/.cxx/RelWithDebInfo/4a6o343u/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/flutter practice/FLUTTER/real_chat/android/app/.cxx/RelWithDebInfo/4a6o343u/arm64-v8a/CMakeFiles/rebuild_cache.dir
